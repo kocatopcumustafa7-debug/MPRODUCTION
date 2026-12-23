@@ -15,7 +15,20 @@
    * **Analiz Menüsü (11 Seçenek):** Yakalanan veya galeriden seçilen görseller üzerinde 11 farklı spektral ve EXIF katman analizi yapar.
    * **Kamera Online/Offline:** Sensörü kapatıp yetkisiz kamera erişimlerine karşı sesli alarm korumasını devreye alır.
 
-## Projeye Destek Olun (Donation)
-Bu yazılım tamamen ücretsiz sunulmaktadır. Geliştirme çalışmalarına gönüllü destek olmak isterseniz:
-* [Bağış Linkiniz Buraya Gelecek]
+
+## Projeye Destek Olun (Donation / Support the Project)
+
+**MPRODUCTION** tamamen ücretsiz ve açık kaynaklı (GNU GPLv3) olarak sunulmaktadır. Geliştirme ve bilimsel analiz çalışmalarını desteklemek isterseniz doğrudan kripto cüzdan adresleri üzerinden gönüllü bağışta bulunabilirsiniz (banka veya aracı kurum kullanılmamaktadır):
+
+* **MetaMask (Ethereum / Polygon / Arbitrum / Base / BNB — ETH, USDT, USDC):**
+  `0x298E7F8B289698eC93115743a116d08c2e2e8Cc8`
+
+* **Phantom (Solana — SOL, USDC, USDT):**
+  `6RkEzfw5HRhVg6HAD2k5VsyLNKgWWHbpkLqGs7jRtFVZ`
+
+* **Phantom (Bitcoin — BTC):**
+  `bc1pmkxncuxwue8d2jyq4apq7k8ngvw4jlwr2ef6gt9rfeh5nawjus5s9p8mh2`
+
+
+
 * ![GitHub Downloads](https://img.shields.io/github/downloads/kocatopcumustafa7-debug/MPRODUCTION/total)
