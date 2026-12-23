@@ -18,3 +18,4 @@
 ## Projeye Destek Olun (Donation)
 Bu yazılım tamamen ücretsiz sunulmaktadır. Geliştirme çalışmalarına gönüllü destek olmak isterseniz:
 * [Bağış Linkiniz Buraya Gelecek]
+* ![GitHub Downloads](https://img.shields.io/github/downloads/kocatopcumustafa7-debug/MPRODUCTION/total)
